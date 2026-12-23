@@ -1,0 +1,6 @@
+{
+  "name": "برای قهرمان زندگی من",
+  "description": "یک تجربه دیجیتال مدرن، احساسی و ویژه روز پدر به زبان فارسی با طراحی راست‌به‌چپ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
